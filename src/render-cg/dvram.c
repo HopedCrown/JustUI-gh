@@ -16,8 +16,8 @@ uint16_t *gint_vram;
 
 #if GINT_OS_CP
 
-uint16_t *gint_vram = (void *)0x8c000000;
-static uint16_t *vram_1 = (void *)0x8c000000, *vram_2 = (void *)0x8c000000;
+uint16_t *gint_vram = (void *)0xac000000;
+static uint16_t *vram_1 = (void *)0xac000000, *vram_2 = (void *)0xac000000;
 
 static uint8_t *gint_vrambackup = NULL;
 static int gint_vrambackup_size = -1;
